@@ -61,4 +61,4 @@ in. See the grading section of the [teacher guide](TEACHER-GUIDE.md#7-grading-is
 
 ## License
 
-Apache-2.0. See `LICENSE` and `NOTICE`. All examples are invented.
+CC BY-NC-SA 4.0. Teachers may use, share and adapt this with credit to Andrew Irvine. No selling or other commercial use. Adapted versions must use the same license. This covers only Andrew Irvine's own work: bundled third-party libraries keep their own licenses (see NOTICE). Versions published before December 6, 2026 were under Apache 2.0, and copies obtained then keep those terms. All examples are invented.
